@@ -1,0 +1,20 @@
+# Robot Framework
+results/
+log.html
+output.xml
+report.html
+*.pyc
+__pycache__/
+
+# Ambientes virtuais
+venv/
+.env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
